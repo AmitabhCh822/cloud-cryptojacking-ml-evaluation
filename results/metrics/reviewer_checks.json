@@ -1,0 +1,379 @@
+{
+  "ds2os": {
+    "majority": {
+      "accuracy": 0.9720168364591287,
+      "f1_weighted": 0.9582237969696914,
+      "precision_weighted": 0.9448167303600126
+    },
+    "accuracy_ci": {
+      "Random Forest": [
+        0.9615,
+        0.9637
+      ],
+      "XGBoost": [
+        0.9614,
+        0.9637
+      ],
+      "LightGBM": [
+        0.9614,
+        0.9637
+      ],
+      "Gradient Boosting": [
+        0.9612,
+        0.9634
+      ],
+      "Decision Tree": [
+        0.9615,
+        0.9637
+      ],
+      "KNN": [
+        0.9916,
+        0.9926
+      ]
+    },
+    "mcnemar": {
+      "Random Forest | XGBoost": {
+        "a_only": 3,
+        "b_only": 0,
+        "p": 0.25
+      },
+      "Random Forest | LightGBM": {
+        "a_only": 3,
+        "b_only": 0,
+        "p": 0.25
+      },
+      "Random Forest | Gradient Boosting": {
+        "a_only": 30,
+        "b_only": 0,
+        "p": 1.862645149230957e-09
+      },
+      "Random Forest | Decision Tree": {
+        "a_only": 0,
+        "b_only": 0,
+        "p": 1.0
+      },
+      "Random Forest | KNN": {
+        "a_only": 727,
+        "b_only": 3898,
+        "p": 0.0
+      },
+      "XGBoost | LightGBM": {
+        "a_only": 1,
+        "b_only": 1,
+        "p": 1.0
+      },
+      "XGBoost | Gradient Boosting": {
+        "a_only": 28,
+        "b_only": 1,
+        "p": 1.1175870895385742e-07
+      },
+      "XGBoost | Decision Tree": {
+        "a_only": 0,
+        "b_only": 3,
+        "p": 0.25
+      },
+      "XGBoost | KNN": {
+        "a_only": 727,
+        "b_only": 3901,
+        "p": 0.0
+      },
+      "LightGBM | Gradient Boosting": {
+        "a_only": 28,
+        "b_only": 1,
+        "p": 1.1175870895385742e-07
+      },
+      "LightGBM | Decision Tree": {
+        "a_only": 0,
+        "b_only": 3,
+        "p": 0.25
+      },
+      "LightGBM | KNN": {
+        "a_only": 727,
+        "b_only": 3901,
+        "p": 0.0
+      },
+      "Gradient Boosting | Decision Tree": {
+        "a_only": 0,
+        "b_only": 30,
+        "p": 1.862645149230957e-09
+      },
+      "Gradient Boosting | KNN": {
+        "a_only": 727,
+        "b_only": 3928,
+        "p": 0.0
+      },
+      "Decision Tree | KNN": {
+        "a_only": 727,
+        "b_only": 3898,
+        "p": 0.0
+      }
+    },
+    "disagreements": {
+      "Random Forest | XGBoost": 3,
+      "Random Forest | LightGBM": 3,
+      "Random Forest | Gradient Boosting": 30,
+      "Random Forest | Decision Tree": 0,
+      "Random Forest | KNN": 4625,
+      "XGBoost | LightGBM": 2,
+      "XGBoost | Gradient Boosting": 29,
+      "XGBoost | Decision Tree": 3,
+      "XGBoost | KNN": 4628,
+      "LightGBM | Gradient Boosting": 29,
+      "LightGBM | Decision Tree": 3,
+      "LightGBM | KNN": 4628,
+      "Gradient Boosting | Decision Tree": 30,
+      "Gradient Boosting | KNN": 4655,
+      "Decision Tree | KNN": 4625
+    },
+    "distinct_feature_combinations": 359,
+    "predict_us_per_sample": {
+      "Random Forest": 2.020134486803828,
+      "XGBoost": 0.9196942338854293,
+      "LightGBM": 1.398392984188916,
+      "Gradient Boosting": 1.76951724619571,
+      "Decision Tree": 0.05139124280668555,
+      "KNN": 91.64297107630279
+    },
+    "cross_fitted_leakage": [
+      {
+        "feature": "sourceID",
+        "L_heldout": 0.9828,
+        "L_star_heldout": 0.386,
+        "test_values_unseen_in_train": 0
+      },
+      {
+        "feature": "sourceAddress",
+        "L_heldout": 0.9833,
+        "L_star_heldout": 0.403,
+        "test_values_unseen_in_train": 0
+      },
+      {
+        "feature": "sourceType",
+        "L_heldout": 0.9805,
+        "L_star_heldout": 0.302,
+        "test_values_unseen_in_train": 0
+      },
+      {
+        "feature": "sourceLocation",
+        "L_heldout": 0.972,
+        "L_star_heldout": 0.0,
+        "test_values_unseen_in_train": 0
+      },
+      {
+        "feature": "destinationServiceAddress",
+        "L_heldout": 0.9813,
+        "L_star_heldout": 0.332,
+        "test_values_unseen_in_train": 1
+      },
+      {
+        "feature": "destinationServiceType",
+        "L_heldout": 0.9811,
+        "L_star_heldout": 0.323,
+        "test_values_unseen_in_train": 0
+      },
+      {
+        "feature": "destinationLocation",
+        "L_heldout": 0.972,
+        "L_star_heldout": 0.0,
+        "test_values_unseen_in_train": 0
+      },
+      {
+        "feature": "accessedNodeAddress",
+        "L_heldout": 0.9814,
+        "L_star_heldout": 0.334,
+        "test_values_unseen_in_train": 20
+      },
+      {
+        "feature": "accessedNodeType",
+        "L_heldout": 0.9729,
+        "L_star_heldout": 0.031,
+        "test_values_unseen_in_train": 0
+      },
+      {
+        "feature": "operation",
+        "L_heldout": 0.9725,
+        "L_star_heldout": 0.016,
+        "test_values_unseen_in_train": 0
+      },
+      {
+        "feature": "value",
+        "L_heldout": 0.9861,
+        "L_star_heldout": 0.502,
+        "test_values_unseen_in_train": 196
+      },
+      {
+        "feature": "timestamp",
+        "L_heldout": 0.9797,
+        "L_star_heldout": 0.275,
+        "test_values_unseen_in_train": 94804
+      }
+    ]
+  },
+  "nsl_kdd": {
+    "majority": {
+      "accuracy": 0.43075762952448543,
+      "f1_weighted": 0.2593760558246646,
+      "precision_weighted": 0.18555213539355384
+    },
+    "accuracy_ci": {
+      "Random Forest": [
+        0.7662,
+        0.7771
+      ],
+      "XGBoost": [
+        0.7995,
+        0.8099
+      ],
+      "LightGBM": [
+        0.7982,
+        0.8086
+      ],
+      "Gradient Boosting": [
+        0.7687,
+        0.7796
+      ],
+      "Decision Tree": [
+        0.7711,
+        0.782
+      ],
+      "KNN": [
+        0.762,
+        0.773
+      ]
+    },
+    "mcnemar": {
+      "Random Forest | XGBoost": {
+        "a_only": 82,
+        "b_only": 827,
+        "p": 1.8924260197094048e-134
+      },
+      "Random Forest | LightGBM": {
+        "a_only": 119,
+        "b_only": 835,
+        "p": 1.488561782689891e-118
+      },
+      "Random Forest | Gradient Boosting": {
+        "a_only": 186,
+        "b_only": 242,
+        "p": 0.00784834472294784
+      },
+      "Random Forest | Decision Tree": {
+        "a_only": 390,
+        "b_only": 501,
+        "p": 0.00022857816703040208
+      },
+      "Random Forest | KNN": {
+        "a_only": 723,
+        "b_only": 630,
+        "p": 0.012379236362182348
+      },
+      "XGBoost | LightGBM": {
+        "a_only": 295,
+        "b_only": 266,
+        "p": 0.23714185320917192
+      },
+      "XGBoost | Gradient Boosting": {
+        "a_only": 815,
+        "b_only": 126,
+        "p": 2.091120738239772e-111
+      },
+      "XGBoost | Decision Tree": {
+        "a_only": 714,
+        "b_only": 80,
+        "p": 9.270067374750004e-112
+      },
+      "XGBoost | KNN": {
+        "a_only": 1391,
+        "b_only": 553,
+        "p": 2.3330761040952885e-80
+      },
+      "LightGBM | Gradient Boosting": {
+        "a_only": 819,
+        "b_only": 159,
+        "p": 1.4223187729501153e-98
+      },
+      "LightGBM | Decision Tree": {
+        "a_only": 826,
+        "b_only": 221,
+        "p": 9.268197456206787e-78
+      },
+      "LightGBM | KNN": {
+        "a_only": 1350,
+        "b_only": 541,
+        "p": 4.59167570258525e-77
+      },
+      "Gradient Boosting | Decision Tree": {
+        "a_only": 452,
+        "b_only": 507,
+        "p": 0.08120252752253647
+      },
+      "Gradient Boosting | KNN": {
+        "a_only": 825,
+        "b_only": 676,
+        "p": 0.00013341357620623613
+      },
+      "Decision Tree | KNN": {
+        "a_only": 1083,
+        "b_only": 879,
+        "p": 4.584288916792957e-06
+      }
+    },
+    "holdout_counts": {
+      "normal": 9711,
+      "seen_attack": 9083,
+      "novel_attack": 3750
+    },
+    "decomposition": {
+      "Random Forest": {
+        "specificity_holdout": 0.9719905262073937,
+        "recall_seen_holdout": 0.75900033028735,
+        "recall_novel_holdout": 0.28373333333333334,
+        "specificity_random": 0.9995050240063357,
+        "recall_random": 0.9980669736767298
+      },
+      "XGBoost": {
+        "specificity_holdout": 0.9708577901348986,
+        "recall_seen_holdout": 0.7763954640537267,
+        "recall_novel_holdout": 0.4432,
+        "specificity_random": 0.9991585408107707,
+        "recall_random": 0.9985786571152425
+      },
+      "LightGBM": {
+        "specificity_holdout": 0.9705488621151271,
+        "recall_seen_holdout": 0.7773863261037103,
+        "recall_novel_holdout": 0.4338666666666667,
+        "specificity_random": 0.9993565312082364,
+        "recall_random": 0.9987492182614134
+      },
+      "Gradient Boosting": {
+        "specificity_holdout": 0.9703429101019463,
+        "recall_seen_holdout": 0.7747440273037542,
+        "recall_novel_holdout": 0.2648,
+        "specificity_random": 0.9991090432114043,
+        "recall_random": 0.9980669736767298
+      },
+      "Decision Tree": {
+        "specificity_holdout": 0.9690042220162702,
+        "recall_seen_holdout": 0.7595508092040075,
+        "recall_novel_holdout": 0.3197333333333333,
+        "specificity_random": 0.9984655744196407,
+        "recall_random": 0.9974415828074364
+      },
+      "KNN": {
+        "specificity_holdout": 0.9761095664710122,
+        "recall_seen_holdout": 0.7192557525046791,
+        "recall_novel_holdout": 0.34453333333333336,
+        "specificity_random": 0.996089689650052,
+        "recall_random": 0.9955654101995566
+      }
+    },
+    "predict_us_per_sample": {
+      "Random Forest": 3.3504547551451647,
+      "XGBoost": 0.9928980216508418,
+      "LightGBM": 2.0194648243492828,
+      "Gradient Boosting": 1.9902405074482905,
+      "Decision Tree": 0.12011226933714315,
+      "KNN": 252.60047493789324
+    }
+  }
+}
