@@ -13,7 +13,8 @@ authors:
     email: elsayeny@ucmail.uc.edu
 repository-code: "https://github.com/AmitabhCh822/cloud-cryptojacking-ml-evaluation"
 license: MIT
-version: 1.0.0
+version: 1.1.0
+doi: 10.5281/zenodo.23354757
 keywords:
   - cryptojacking
   - cloud security
@@ -29,4 +30,9 @@ preferred-citation:
     - family-names: Elsayed
       given-names: Nelly
   year: 2026
-  status: submitted
+  status: in-press
+  conference:
+    name: "3rd International Conference on Intelligent Digital Systems and Sustainable Technology (ICIDST 2026)"
+  publisher:
+    name: Springer
+  collection-title: "Lecture Notes in Networks and Systems"

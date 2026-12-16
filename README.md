@@ -6,7 +6,9 @@ Code for the paper:
 > Amitabh Chakravorty and Nelly Elsayed
 > School of Information Technology, University of Cincinnati
 
-Six classical models (Random Forest, XGBoost, LightGBM, Gradient Boosting, Decision Tree and KNN) are evaluated on two public proxy datasets, DS2OS and NSL-KDD. No public dataset of labeled cloud-native cryptojacking telemetry exists, so both serve as proxies. Neither contains mining traffic, so the results describe evaluation practice rather than cryptojacking detection itself. The experiments show how much of a reported score comes from preprocessing and evaluation choices rather than from the model itself.
+Every release is archived on Zenodo at [doi.org/10.5281/zenodo.23354757](https://doi.org/10.5281/zenodo.23354757), which always resolves to the latest version.
+
+Six classical models (Random Forest, XGBoost, LightGBM, Gradient Boosting, Decision Tree and KNN) are evaluated on two public proxy datasets, DS2OS and NSL-KDD. No public dataset pairs real cryptomining with labeled multi-tenant cloud telemetry, so both serve as proxies. Neither contains mining traffic, so the results describe evaluation practice rather than cryptojacking detection itself. The experiments show how much of a reported score comes from preprocessing and evaluation choices rather than from the model itself.
 
 ## What each script produces
 
