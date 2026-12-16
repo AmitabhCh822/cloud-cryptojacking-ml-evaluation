@@ -8,4 +8,5 @@ imbalanced-learn==0.14.2
 numpy>=1.24
 pandas>=2.0
 matplotlib>=3.7
+statsmodels>=0.14
 kaggle>=1.5

@@ -6,20 +6,21 @@ Code for the paper:
 > Amitabh Chakravorty and Nelly Elsayed
 > School of Information Technology, University of Cincinnati
 
-Six classical models (Random Forest, XGBoost, LightGBM, Gradient Boosting, Decision Tree and KNN) are evaluated on two public proxy datasets, DS2OS and NSL-KDD. No public cloud-native cryptojacking dataset exists, so both serve as behavioral stand-ins. The experiments show how much of a reported score comes from preprocessing and evaluation choices rather than from the model itself.
+Six classical models (Random Forest, XGBoost, LightGBM, Gradient Boosting, Decision Tree and KNN) are evaluated on two public proxy datasets, DS2OS and NSL-KDD. No public dataset of labeled cloud-native cryptojacking telemetry exists, so both serve as proxies. Neither contains mining traffic, so the results describe evaluation practice rather than cryptojacking detection itself. The experiments show how much of a reported score comes from preprocessing and evaluation choices rather than from the model itself.
 
 ## What each script produces
 
 | Script | Paper output |
 |---|---|
 | `src/1_download_data.py` | Downloads both datasets from Kaggle |
-| `src/2_preprocess.py` | Dataset statistics in Section 4 (class counts, SMOTE samples, unseen attack types) |
+| `src/2_preprocess.py` | Dataset statistics in Section 3 (class counts, SMOTE samples, unseen attack types) |
 | `src/3_train_evaluate.py` | Table 2 (overall performance) and Table 3 (attack-class metrics and MCC) |
 | `src/4_leakage_analysis.py` | Table 4 (leakage scores), Fig. 1 (leakage ablation) and the destinationServiceAddress check |
 | `src/5_generalization.py` | Table 5 (seen versus novel attacks) and Fig. 2 (per-class recall) |
 | `src/6_robustness.py` | Ten-seed stability and the SMOTE-N comparison |
+| `src/7_reviewer_checks.py` | Majority-class baseline rows in Tables 2 and 3, Wilson intervals and McNemar tests, the cross-fitted leakage check in Section 2.4, the holdout breakdown by seen and novel attack families in Section 4.4 and per-sample prediction cost |
 
-`src/common.py` holds the shared pipeline and the model configurations from Table 1. `src/plots.py` draws both figures. Results land in `results/metrics/` as CSV files and in `results/figures/` as PNG files. Every script also writes `results/environment_*.json` with the Python and library versions of that run.
+`src/common.py` holds the shared pipeline and the model configurations from Table 1. `src/plots.py` draws both figures. Results land in `results/metrics/` as CSV files and in `results/figures/` as PNG files. Every script also writes `results/environment_*.json` with the Python and library versions of that run. `7_reviewer_checks.py` was added for the camera-ready version and run separately on a two-vCPU Linux machine, recorded in `results/environment_reviewer_checks.json`. Its Random Forest, XGBoost, LightGBM, Decision Tree and KNN predictions reproduce the confusion matrices of the original run exactly.
 
 ## Getting started
 
@@ -41,6 +42,7 @@ os.environ["KAGGLE_KEY"] = "your_key"
 !python src/4_leakage_analysis.py
 !python src/5_generalization.py
 !python src/6_robustness.py
+!python src/7_reviewer_checks.py
 ```
 
 ### Local machine
