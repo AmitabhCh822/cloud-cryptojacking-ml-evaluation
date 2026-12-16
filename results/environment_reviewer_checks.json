@@ -1,0 +1,14 @@
+{
+  "script": "reviewer_checks",
+  "python": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v2641-x86_64-with-glibc2.39",
+  "processor": "x86_64",
+  "cpu_count": 2,
+  "numpy": "2.5.3",
+  "pandas": "3.0.5",
+  "scikit-learn": "1.6.1",
+  "xgboost": "3.4.1",
+  "lightgbm": "4.7.0",
+  "imbalanced-learn": "0.14.2",
+  "matplotlib": "3.11.2"
+}
